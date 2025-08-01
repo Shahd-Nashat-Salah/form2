@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="ass1.css">
+    <title>assignment</title>
+    <style>
+        body{border-style:solid;padding: 10px;}
+.flex{display: flex; flex-direction:row; justify-content: space-around;}
+.form{border-style:solid;padding: 10px;}
+.left{width: 45%; text-align: left;}
+.right{width: 45%; text-align: left;}
+.f{display: flex; flex-direction: row;}
+.t{width: 100%; border-collapse: collapse; text-align: center;}
+.th{background: black;color: white;}
+
+
+    </style>
+</head>
+<body>
+    <div class="flex">
+        <button> Home</button>
+        <button> Form</button>
+        <button> About</button>
+
+    </div >
+    <br>
+    <div class="flex">
+<div class="left">
+<h3>Login</h3>
+    <form class="form">
+        <label for="name">Username or email address *</label> <br>
+        <input type="text" id="name">
+        <br>
+        <label for="password">Password *</label> <br>
+        <input type="text" id="password"> <br>
+
+        <button type="submit">LOGIN</button>
+        <input type="checkbox" >Remember me <br> <br>
+
+        <a href="#"> Lost your password?</a> <br>
+
+    </form>
+</div>
+
+<div class="right">
+
+    <h3>We are:</h3>
+    <ul>
+        <li>New company</li>
+        <li>Local</li>
+        <li>Having good international connections</li>
+    </ul>
+</div>
+    </div>
+    <br>
+    <br>
+    <table  class="t">
+     <tr  class="th">
+        <th>Company name</th>
+        <th>Phone</th>
+        <th>Post code</th>
+     </tr>
+        
+    <tr>
+        <td>Sohar Water</td>
+        <td>999000999</td>
+        <td>555</td>
+      </tr>  
+      
+    </table>
+</body>
+</html>
